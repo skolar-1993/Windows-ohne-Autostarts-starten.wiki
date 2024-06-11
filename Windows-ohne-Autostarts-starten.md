@@ -1,0 +1,1 @@
+Sichert die Autostart-Programme unter Windows, entfernt sie und rebootet Windows - nun ohne Autostarts und pfeilschnell. Danach werden die Autostarts automatisch wiederhergestellt.
